@@ -2,6 +2,10 @@
 
 **Ferramentas de PDF que não mandam seus arquivos pra ninguém.**
 
+👉 **[Usar online](https://heisenhash.github.io/flexpdf/)** · **[Baixar o FlexPDF (arquivo .html)](https://github.com/heisenhash/flexpdf/releases/latest/download/flexpdf.html)**
+
+Depois de baixar, é só abrir o arquivo no navegador. Não precisa instalar nada.
+
 ## A proposta
 
 Quase todo site de "juntar PDF" ou "comprimir PDF" funciona do mesmo jeito: você envia o arquivo pro servidor deles, eles processam lá e devolvem. No meio do caminho, o seu documento passou pela máquina de outra pessoa. Pode ser um RG, um comprovante de residência, um contrato, um laudo, um histórico escolar.
@@ -18,13 +22,17 @@ O FlexPDF faz o contrário. Tudo acontece dentro do seu navegador, no seu aparel
 
 ### Como conferir sozinho
 
-Não precisa confiar na minha palavra:
-
 1. abra o FlexPDF e aperte `F12`, aba **Rede** (Network)
 2. use qualquer ferramenta com um PDF seu
 3. veja que nenhum pedido sai pra internet
 
 Ou mais simples ainda: desligue o Wi-Fi depois de abrir a página e use normalmente.
+
+### É seguro baixar?
+
+O FlexPDF não é um programa instalável (não é `.exe`, `.apk` nem nada parecido). É uma página HTML, que abre e roda dentro do navegador, com as mesmas restrições de qualquer site: não consegue mexer nos seus arquivos sozinho, só nos que você escolher enviar pra ele, e não tem acesso ao resto do sistema.
+
+O código está todo aberto aqui no repositório e não tem nada escondido nem baixado de fora. Se quiser uma segunda opinião, dá pra enviar o arquivo pro [VirusTotal](https://www.virustotal.com) antes de abrir.
 
 ## Como usar
 
