@@ -2,9 +2,11 @@
 
 **Ferramentas de PDF que não mandam seus arquivos pra ninguém.**
 
-👉 **[Usar online](https://heisenhash.github.io/flexpdf/)** · **[Baixar o FlexPDF (arquivo .html)](https://github.com/heisenhash/flexpdf/releases/latest/download/flexpdf.html)**
+👉 **[Baixar o FlexPDF (arquivo .html)](https://github.com/heisenhash/flexpdf/releases/latest/download/flexpdf.html)**
 
 Depois de baixar, é só abrir o arquivo no navegador. Não precisa instalar nada.
+
+![Tela inicial do FlexPDF com as ferramentas](imagens/inicio.png)
 
 ## A proposta
 
@@ -17,7 +19,7 @@ O FlexPDF faz o contrário. Tudo acontece dentro do seu navegador, no seu aparel
 - **sem envio:** nenhum PDF é mandado pra servidor nenhum
 - **sem conta:** não tem cadastro, login nem e-mail
 - **sem rastreio:** não tem anúncio, analytics nem cookie de terceiros
-- **funciona offline:** depois que a página abre, dá pra tirar a internet e continuar usando
+- **funciona offline:** não precisa de internet nenhuma, nem pra abrir
 - **dá pra conferir:** o código é aberto e está todo num arquivo só
 
 ### Como conferir sozinho
@@ -26,7 +28,7 @@ O FlexPDF faz o contrário. Tudo acontece dentro do seu navegador, no seu aparel
 2. use qualquer ferramenta com um PDF seu
 3. veja que nenhum pedido sai pra internet
 
-Ou mais simples ainda: desligue o Wi-Fi depois de abrir a página e use normalmente.
+Ou mais simples ainda: desligue o Wi-Fi e use normalmente.
 
 ### É seguro baixar?
 
@@ -36,11 +38,17 @@ O código está todo aberto aqui no repositório e não tem nada escondido nem b
 
 ## Como usar
 
-1. abra o link do site (ou baixe o `flexpdf.html` em **Releases** e abra no navegador)
+1. baixe o `flexpdf.html` (link no topo ou em **Releases**) e abra no navegador
 2. escolha a ferramenta
 3. envie os arquivos, ajuste o que quiser e clique em **Gerar PDF**
 
 No computador dá pra instalar como app pelo botão **Instalar** da barra do navegador. Tem tema claro e escuro no botão do topo.
+
+## Telas
+
+| Montando um PDF com prévia ao vivo | Tema escuro |
+|---|---|
+| ![Ferramenta Montar PDF com a prévia das páginas](imagens/montar-pdf.png) | ![FlexPDF no tema escuro](imagens/tema-escuro.png) |
 
 ## O que dá pra fazer
 
