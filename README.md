@@ -1,0 +1,66 @@
+# FlexPDF
+
+**Ferramentas de PDF que não mandam seus arquivos pra ninguém.**
+
+## A proposta
+
+Quase todo site de "juntar PDF" ou "comprimir PDF" funciona do mesmo jeito: você envia o arquivo pro servidor deles, eles processam lá e devolvem. No meio do caminho, o seu documento passou pela máquina de outra pessoa. Pode ser um RG, um comprovante de residência, um contrato, um laudo, um histórico escolar.
+
+E isso acontece justamente com os documentos mais sensíveis. Órgãos públicos, universidades e o Judiciário costumam pedir **um PDF único com todos os anexos**, muitas vezes com limite de tamanho: inscrição em edital, auxílio estudantil, processo judicial, pedido no gov.br. Pra montar esse arquivo, a pessoa acaba subindo RG, comprovante de renda, laudo e contrato num site qualquer.
+
+O FlexPDF faz o contrário. Tudo acontece dentro do seu navegador, no seu aparelho. O arquivo nunca sai dali. Dá pra juntar os anexos na ordem certa, numerar as páginas, comprimir pra caber no limite e limpar os metadados antes de enviar.
+
+- **sem envio:** nenhum PDF é mandado pra servidor nenhum
+- **sem conta:** não tem cadastro, login nem e-mail
+- **sem rastreio:** não tem anúncio, analytics nem cookie de terceiros
+- **funciona offline:** depois que a página abre, dá pra tirar a internet e continuar usando
+- **dá pra conferir:** o código é aberto e está todo num arquivo só
+
+### Como conferir sozinho
+
+Não precisa confiar na minha palavra:
+
+1. abra o FlexPDF e aperte `F12`, aba **Rede** (Network)
+2. use qualquer ferramenta com um PDF seu
+3. veja que nenhum pedido sai pra internet
+
+Ou mais simples ainda: desligue o Wi-Fi depois de abrir a página e use normalmente.
+
+## Como usar
+
+1. abra o link do site (ou baixe o `flexpdf.html` em **Releases** e abra no navegador)
+2. escolha a ferramenta
+3. envie os arquivos, ajuste o que quiser e clique em **Gerar PDF**
+
+No computador dá pra instalar como app pelo botão **Instalar** da barra do navegador. Tem tema claro e escuro no botão do topo.
+
+## O que dá pra fazer
+
+- montar um PDF com imagens, textos e outros PDFs
+- juntar e reorganizar páginas
+- dividir PDF
+- comprimir
+- marca d'água e numeração de páginas
+- assinar
+- apagar ou cobrir trechos e escrever por cima
+- limpar metadados (autor, programa, datas), útil antes de compartilhar um arquivo
+- PDF para imagens (PNG ou JPG)
+
+## Sobre o código
+
+É um arquivo HTML só, com tudo dentro, inclusive as bibliotecas. Não precisa instalar nada nem rodar servidor. O arquivo de download e o código são o mesmo `flexpdf.html`.
+
+A estrutura do site foi feita com ajuda de IA.
+
+## Bibliotecas usadas
+
+O FlexPDF só existe por causa destes projetos abertos. Eles vão embutidos no arquivo com os avisos de licença originais:
+
+- [pdf-lib](https://github.com/Hopding/pdf-lib), licença MIT (inclui trecho da tslib, da Microsoft, licença Apache 2.0)
+- [PDF.js](https://github.com/mozilla/pdf.js), da Mozilla, licença Apache 2.0
+- [JSZip](https://github.com/Stuk/jszip), licença MIT ou GPLv3 (usa a [pako](https://github.com/nodeca/pako), licença MIT)
+- [core-js](https://github.com/zloirock/core-js), licença MIT
+
+## Licença
+
+MIT. Veja o arquivo `LICENSE`.
